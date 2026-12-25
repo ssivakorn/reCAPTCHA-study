@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset or prompt in your research, please cite our paper."
+title: "reCAPTCHA Study"
+type: dataset
+authors:
+  - family-names: Sivakorn
+    given-names: Suphannee
+  - family-names: Gottlieb
+    given-names: Samantha
+repository-code: "https://github.com/ssivakorn/reCAPTCHA-study"
+license: CC-BY-NC-4.0
+preferred-citation:
+  type: conference-paper
+  title: "Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot"
+  authors:
+    - family-names: Sivakorn
+      given-names: Suphannee
+    - family-names: Gottlieb
+      given-names: Samantha
+  collection-title: "Proceedings of the 29th Information Security Conference (ISC)"
+  conference:
+    name: "29th Information Security Conference (ISC 2026)"
+  year: 2026
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2609.18518
+      description: "arXiv preprint"
+  url: "https://arxiv.org/abs/2609.18518"

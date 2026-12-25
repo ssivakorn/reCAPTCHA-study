@@ -4,6 +4,7 @@
 [![Validate Dataset](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml/badge.svg)](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml)
 ![Challenges](https://img.shields.io/badge/reCAPTCHA-1000%20challenges-green?logo=google&logoColor=white)
 
+This repository accompanies the paper **[Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot](https://arxiv.org/abs/2609.18518)**, published at the [29th Information Security Conference (ISC 2026)](https://isc2026.github.io/). This work was also presented at [Summercon 2026](https://legacy.summercon.org/category/summercon-2026/).
 
 ## Repository contents
 
@@ -132,6 +133,23 @@ This dataset accompanies the paper *"Robot Visions: Breaking reCAPTCHA at Zero C
 The reported prompt-only result (98% on a 50-challenge sample) used Claude Sonnet 4.6 via Claude Code in its default configuration; extended thinking was not enabled.
 
 To limit misuse, the end-to-end online solver (which additionally automates browser interaction) and the solver source code are not released.
+
+## Citation
+
+If you use this dataset or prompt in your research, please cite our paper ([arXiv:2609.18518](https://arxiv.org/abs/2609.18518)):
+
+```bibtex
+@inproceedings{sivakorn2026robotvisions,
+  title         = {Robot Visions: Breaking {reCAPTCHA} at Zero Cost and Zero Shot},
+  author        = {Sivakorn, Suphannee and Gottlieb, Samantha},
+  booktitle     = {Proceedings of the 29th Information Security Conference (ISC)},
+  year          = {2026},
+  eprint        = {2609.18518},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2609.18518}
+}
+```
 
 ## License
 
