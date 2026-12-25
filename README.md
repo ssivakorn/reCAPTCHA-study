@@ -133,6 +133,23 @@ The reported prompt-only result (98% on a 50-challenge sample) used Claude Sonne
 
 To limit misuse, the end-to-end online solver (which additionally automates browser interaction) and the solver source code are not released.
 
+## Citation
+
+If you use this dataset or prompt in your research, please cite our paper ([arXiv:2609.18518](https://arxiv.org/abs/2609.18518)):
+
+```bibtex
+@inproceedings{sivakorn2026robotvisions,
+  title         = {Robot Visions: Breaking {reCAPTCHA} at Zero Cost and Zero Shot},
+  author        = {Sivakorn, Suphannee and Gottlieb, Samantha},
+  booktitle     = {Proceedings of the 29th Information Security Conference (ISC)},
+  year          = {2026},
+  eprint        = {2609.18518},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  url           = {https://arxiv.org/abs/2609.18518}
+}
+```
+
 ## License
 
 Copyright (c) 2026. This dataset is released under [CC BY-NC 4.0](LICENSE) (Attribution-NonCommercial). You may share and adapt it with attribution, for non-commercial purposes only.
