@@ -4,6 +4,7 @@
 [![Validate Dataset](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml/badge.svg)](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml)
 ![Challenges](https://img.shields.io/badge/reCAPTCHA-1000%20challenges-green?logo=google&logoColor=white)
 
+This repository accompanies the paper **[Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot](https://arxiv.org/abs/2609.18518)** by Suphannee Sivakorn and Samantha Gottlieb, published at the 29th Information Security Conference (ISC 2026). This work was also presented at [Summercon 2026](https://www.summercon.org/).
 
 ## Repository contents
 
