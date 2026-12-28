@@ -1,0 +1,9 @@
+{
+  "instruction": "Select all squares with\ncrosswalks",
+  "keyword": "crosswalks",
+  "correct_answers": [
+    4,
+    8,
+    9
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "instruction": "Select all squares with\nbuses",
+  "keyword": "buses",
+  "correct_answers": [
+    0,
+    4,
+    7,
+    8,
+    11
+  ]
+}

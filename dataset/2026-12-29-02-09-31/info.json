@@ -1,0 +1,12 @@
+{
+  "instruction": "Select all squares with\nbicycles",
+  "keyword": "bicycles",
+  "correct_answers": [
+    6,
+    9,
+    10,
+    13,
+    14,
+    15
+  ]
+}
