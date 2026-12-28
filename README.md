@@ -55,20 +55,20 @@ Folder names are collection timestamps, so the two sets can be told apart by dat
 
 | Set | Folders | Type A | Type B | Total |
 |-----|---------|--------|--------|-------|
-| Original (used in the paper) | `2026-04-*`, `2026-05-*` | 662 | 338 | 1,000 |
 | dataset-2026-12 | `2026-12-*` | 350 | 150 | 500 |
+| Original (used in the paper) | `2026-04-*`, `2026-05-*` | 662 | 338 | 1,000 |
 | **All** | | **1,012** | **488** | **1,500** |
 
 To reproduce the paper's results, use only the original 1,000 challenges.
 
 ## Data Collection
 
+**dataset-2026-12:** Challenges were collected during December,
+2026. Repeated challenges within this set were removed.
+
 **Original set:** Challenges were collected by visiting real-world websites with Google
 reCAPTCHA deployed, each time using a fresh browser session with no
 prior browsing history or cookies. Collection took place in mid-2026.
-
-**dataset-2026-12:** Challenges were collected during December,
-2026. Repeated challenges within this set were removed.
 
 ## Annotation
 
