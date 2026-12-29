@@ -1,0 +1,9 @@
+{
+  "instruction": "Select all squares with\ntraffic lights",
+  "keyword": "traffic lights",
+  "correct_answers": [
+    8,
+    9,
+    10
+  ]
+}

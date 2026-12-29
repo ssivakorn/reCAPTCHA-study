@@ -1,0 +1,11 @@
+{
+  "instruction": "Select all squares with\nmotorcycles\nIf there are none, click skip",
+  "keyword": "motorcycles",
+  "correct_answers": [
+    4,
+    8,
+    9,
+    12,
+    13
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instruction": "Select all squares with\nbuses\nIf there are none, click skip",
+  "keyword": "buses",
+  "correct_answers": [
+    0,
+    1,
+    4,
+    5,
+    8,
+    9
+  ]
+}

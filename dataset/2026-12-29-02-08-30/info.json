@@ -1,0 +1,9 @@
+{
+  "instruction": "Select all images with\ncrosswalks",
+  "keyword": "crosswalks",
+  "correct_answers": [
+    2,
+    3,
+    7
+  ]
+}

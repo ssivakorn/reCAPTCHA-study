@@ -1,0 +1,12 @@
+{
+  "instruction": "Select all squares with\nstairs\nIf there are none, click skip",
+  "keyword": "stairs",
+  "correct_answers": [
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+  ]
+}

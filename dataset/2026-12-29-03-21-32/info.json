@@ -1,0 +1,9 @@
+{
+  "instruction": "Select all squares with\nfire hydrants\nIf there are none, click skip",
+  "keyword": "fire hydrants",
+  "correct_answers": [
+    4,
+    8,
+    12
+  ]
+}

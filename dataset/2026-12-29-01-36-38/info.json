@@ -1,0 +1,8 @@
+{
+  "instruction": "Select all squares with\nfire hydrants",
+  "keyword": "fire hydrants",
+  "correct_answers": [
+    5,
+    9
+  ]
+}

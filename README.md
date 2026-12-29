@@ -2,13 +2,13 @@
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?logo=creativecommons&logoColor=white)](LICENSE)
 [![Validate Dataset](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml/badge.svg)](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml)
-![Challenges](https://img.shields.io/badge/reCAPTCHA-1000%20challenges-green?logo=google&logoColor=white)
+![Challenges](https://img.shields.io/badge/reCAPTCHA-2000%20challenges-green?logo=google&logoColor=white)
 
 This repository accompanies the paper **[Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot](https://arxiv.org/abs/2609.18518)**, published at the [29th Information Security Conference (ISC 2026)](https://isc2026.github.io/). This work was also presented at [Summercon 2026](https://legacy.summercon.org/category/summercon-2026/).
 
 ## Repository contents
 
-- **`dataset/`**: 1,000 labeled Google reCAPTCHA visual challenges (662 Type A, 338 Type B), each with the instruction text, extracted keyword, tile images, and human-annotated ground-truth labels. Also available on [Kaggle](https://www.kaggle.com/datasets/ssivakorn/recaptcha-challenge).
+- **`dataset/`**: 2,000 labeled Google reCAPTCHA visual challenges (1,362 Type A, 638 Type B), each with the instruction text, extracted keyword, tile images, and ground-truth labels. Also available on [Kaggle](https://www.kaggle.com/datasets/ssivakorn/recaptcha-challenge). See [Dataset Releases](#dataset-releases).
 - **`reCAPTCHA-solver/SKILL.md`**: the natural-language classification prompt (Claude Code skill) used for the paper's prompt-only evaluation. See [Reproducibility](#reproducibility).
 - **`scripts/`**: dataset validation (`validate.py`).
 - **`images/`**: example challenge figures.
@@ -49,19 +49,44 @@ be identified in a single pass with no tile refresh.
 </p>
 
 
+## Dataset Releases
+
+Folder names are collection timestamps, so the two sets can be told apart by date.
+
+| Set | Folders | Type A | Type B | Total |
+|-----|---------|--------|--------|-------|
+| dataset-2026-12 | `2026-12-*` | 700 | 300 | 1,000 |
+| Original (used in the paper) | `2026-04-*`, `2026-05-*` | 662 | 338 | 1,000 |
+| **All** | | **1,362** | **638** | **2,000** |
+
+To reproduce the paper's results, use only the original 1,000 challenges.
+
+82 of those challenges have had their labels corrected since June 2026. The paper's CLIP and
+OWLv2 results were measured before that. The earlier labels are in version 2 of the
+[Kaggle dataset](https://www.kaggle.com/datasets/ssivakorn/recaptcha-challenge). Version 3 has the
+original set with the corrected labels, and version 4 has all 2,000 challenges.
+
 ## Data Collection
 
-Challenges were collected by visiting real-world websites with Google
+**dataset-2026-12:** Challenges were collected in December 2026. Repeated challenges within this set were removed.
+
+**Original set:** Challenges were collected by visiting real-world websites with Google
 reCAPTCHA deployed, each time using a fresh browser session with no
-prior browsing history or cookies. Collection took place in mid-2026.
+prior browsing history or cookies. Collection took place in April and May 2026.
 
 ## Annotation
 
-Each challenge was manually labeled by a human annotator using a custom
+**dataset-2026-12:** A human annotator labeled each challenge in a custom
+web interface. For some challenges, the interface pre-selected tiles suggested
+by a model (CLIP for Type A, OWLv2 for Type B), which the annotator could
+change. All 1,000 labels were then reviewed with an AI assistant, and the
+annotator approved every correction before it was applied. Labels in this set
+have not been checked against reCAPTCHA's own answers.
+
+**Original set:** Each challenge was manually labeled by a human annotator using a custom
 web interface. The annotator recorded which tiles constitute correct
 answers based on the challenge instruction. Labels reflect strict
 exact-match criteria consistent with reCAPTCHA's own acceptance standard.
-
 
 ## File Formats
 
@@ -130,7 +155,14 @@ This dataset accompanies the paper *"Robot Visions: Breaking reCAPTCHA at Zero C
 
 [`reCAPTCHA-solver/SKILL.md`](reCAPTCHA-solver/SKILL.md) is the natural-language classification prompt (a Claude Code skill) used for the paper's prompt-only evaluation. It instructs a multimodal AI assistant to read each challenge's tiles and classify them for the target keyword. It contains no code and no browser automation, and it operates on the offline challenges in `dataset/`.
 
-The reported prompt-only result (98% on a 50-challenge sample) used Claude Sonnet 4.6 via Claude Code in its default configuration; extended thinking was not enabled.
+The paper reports these prompt-only results, measured on challenges from the original set with Claude Sonnet 5 via Claude Code:
+
+| Type | Correct | Accuracy |
+|------|---------|----------|
+| Type A | 191 of 200 | 95.5% |
+| Type B | 101 of 200 | 50.5% |
+
+The prompt compares its answer with `correct_answers` when that field is present. To repeat this evaluation, remove `correct_answers` from each `info.json` first, as we did, and score the answers separately.
 
 To limit misuse, the end-to-end online solver (which additionally automates browser interaction) and the solver source code are not released.
 

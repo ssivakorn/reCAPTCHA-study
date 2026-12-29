@@ -1,0 +1,11 @@
+{
+  "instruction": "Select all squares with\ntraffic lights\nIf there are none, click skip",
+  "keyword": "traffic lights",
+  "correct_answers": [
+    2,
+    6,
+    7,
+    9,
+    10
+  ]
+}
