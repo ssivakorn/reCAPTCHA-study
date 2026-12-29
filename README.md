@@ -2,13 +2,13 @@
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey?logo=creativecommons&logoColor=white)](LICENSE)
 [![Validate Dataset](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml/badge.svg)](https://github.com/ssivakorn/reCAPTCHA-study/actions/workflows/validate.yml)
-![Challenges](https://img.shields.io/badge/reCAPTCHA-1500%20challenges-green?logo=google&logoColor=white)
+![Challenges](https://img.shields.io/badge/reCAPTCHA-2000%20challenges-green?logo=google&logoColor=white)
 
 This repository accompanies the paper **[Robot Visions: Breaking reCAPTCHA at Zero Cost and Zero Shot](https://arxiv.org/abs/2609.18518)**, published at the [29th Information Security Conference (ISC 2026)](https://isc2026.github.io/). This work was also presented at [Summercon 2026](https://legacy.summercon.org/category/summercon-2026/).
 
 ## Repository contents
 
-- **`dataset/`**: 1,500 labeled Google reCAPTCHA visual challenges (1,012 Type A, 488 Type B), each with the instruction text, extracted keyword, tile images, and ground-truth labels. The original 1,000 are also available on [Kaggle](https://www.kaggle.com/datasets/ssivakorn/recaptcha-challenge). See [Dataset Releases](#dataset-releases).
+- **`dataset/`**: 2,000 labeled Google reCAPTCHA visual challenges (1,362 Type A, 638 Type B), each with the instruction text, extracted keyword, tile images, and ground-truth labels. The original 1,000 are also available on [Kaggle](https://www.kaggle.com/datasets/ssivakorn/recaptcha-challenge). See [Dataset Releases](#dataset-releases).
 - **`reCAPTCHA-solver/SKILL.md`**: the natural-language classification prompt (Claude Code skill) used for the paper's prompt-only evaluation. See [Reproducibility](#reproducibility).
 - **`scripts/`**: dataset validation (`validate.py`).
 - **`images/`**: example challenge figures.
@@ -55,11 +55,15 @@ Folder names are collection timestamps, so the two sets can be told apart by dat
 
 | Set | Folders | Type A | Type B | Total |
 |-----|---------|--------|--------|-------|
-| dataset-2026-12 | `2026-12-*` | 350 | 150 | 500 |
+| dataset-2026-12 | `2026-12-*` | 700 | 300 | 1,000 |
 | Original (used in the paper) | `2026-04-*`, `2026-05-*` | 662 | 338 | 1,000 |
-| **All** | | **1,012** | **488** | **1,500** |
+| **All** | | **1,362** | **638** | **2,000** |
 
 To reproduce the paper's results, use only the original 1,000 challenges.
+
+82 of those challenges have had their labels corrected since June 2026. The paper's CLIP and
+OWLv2 results were measured before that. The earlier labels are in version 2 of the
+[Kaggle dataset](https://www.kaggle.com/datasets/ssivakorn/recaptcha-challenge).
 
 ## Data Collection
 
@@ -75,7 +79,7 @@ prior browsing history or cookies. Collection took place in mid-2026.
 **dataset-2026-12:** A human annotator labeled each challenge in the same
 web interface. For some challenges, the interface pre-selected tiles suggested
 by a model (CLIP for Type A, OWLv2 for Type B), which the annotator could
-change. All 500 labels were then reviewed with an AI assistant, and the
+change. All 1,000 labels were then reviewed with an AI assistant, and the
 annotator approved every correction before it was applied. Labels in this set
 have not been checked against reCAPTCHA's own answers.
 
